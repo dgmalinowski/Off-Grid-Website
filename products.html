@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products - Off-Grid Solutions</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/cart.js" defer></script>
+</head>
+<body>
+  <!-- ===== Header ===== -->
+  <header>
+    <div class="container">
+      <h1>Off-Grid Solutions</h1>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html" aria-current="page">Products</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="resources.html">Resources</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===== Products Section ===== -->
+  <main>
+    <div class="container">
+      <h2 class="section-title">Our Products</h2>
+
+      <section class="product-grid">
+        <!-- Example Product: Solar Outdoor Yard Lamp -->
+        <div class="product-card">
+          <img src="images/solar-yard-lamp.jpg" 
+	  alt="Solar Outdoor Yard Lamp Resin Cartoon" width="220">
+	  <img src="images/squirrel-baby.jpg"        
+	  alt="Solar Outdoor Yard Lamp Resin Cartoon" width="220">
+	  <h3>Solar Outdoor Yard Lamp Resin Cartoon</h3>
+          <p>$24.99</p>
+          <button onclick="addToCart('Solar Outdoor Yard Lamp Resin Cartoon', 24.99)">
+            Add to Cart
+          </button>
+        </div>
+
+        <!-- Add more product cards here the same way -->
+      </section>
+
+      <!-- ===== Shopping Cart ===== -->
+      <section class="cart">
+        <h2>Your Cart</h2>
+        <div id="cart-items"></div>
+        <div id="cart-total"></div>
+      </section>
+    </div>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 Off-Grid Solutions</p>
+    </div>
+  </footer>
+</body>
+</html>
+
